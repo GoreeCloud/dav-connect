@@ -1,0 +1,10 @@
+[package]
+name = "dav-connect"
+version = "0.1.0-dev.1"
+edition = "2024"
+rust-version = "1.99"
+license = "GPL-3.0-only"
+description = "Offline DAV reconciliation and journal development core"
+
+[dependencies]
+rusqlite = { version = "=0.41.0", features = ["bundled"] }

@@ -5,10 +5,10 @@
 | Document type | Project planning record |
 | Authority | GoreeCloud founder |
 | Status | Public repository planning baseline; implementation unverified |
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | Not assigned |
 | Prepared | 2026-12-10 |
-| Last edited | 2026-12-10T11:28:39+00:00 |
+| Last edited | 2026-12-10T11:40:00+00:00 |
 | Canonical location | GoreeCloud/dav-connect/docs/ROADMAP.md |
 | Scope | DAV Connect |
 | Format | UTF-8 Markdown (.md) |
@@ -26,3 +26,7 @@ I will deliver the self-hosted control service and web control center jointly fi
 | 0.8.0 | Linux then Windows/macOS, Firefox/Chrome, supported Apple and wearable companions |
 | 1.0.0 | Independent recovery, security, accessibility, performance, interoperability and release gates |
 I treat these as milestones, not deadlines or delivered releases. I will introduce data-loss guards in the foundation, not postpone basic safety until 0.6.0. No production cutover before verified Candidate acceptance and authorized migration.
+
+## Development checkpoint
+
+0.1.0-dev.1 starts the offline core, bounded planner, durable synthetic journal and fixture CLI. Foundation is not complete: qualified storage/path encryption, dispatch preconditions, real protocol adapters, auth, failure handling, control service and web foundation remain outstanding. No release.
