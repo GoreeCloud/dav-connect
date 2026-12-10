@@ -5,10 +5,10 @@
 | Document type | Project planning record |
 | Authority | GoreeCloud founder |
 | Status | Public repository planning baseline; implementation unverified |
-| Internal document revision | rev.1 |
+| Internal document revision | rev.2 |
 | External document version | Not assigned |
 | Prepared | 2026-12-10 |
-| Last edited | 2026-12-10T11:28:39+00:00 |
+| Last edited | 2026-12-10T11:40:00+00:00 |
 | Canonical location | GoreeCloud/dav-connect/docs/PLANNED FEATURES.md |
 | Scope | DAV Connect |
 | Format | UTF-8 Markdown (.md) |
@@ -30,3 +30,7 @@ I will support CardDAV vCard 3/4, two-way contacts, groups, images, custom field
 | Migration Studio | Previewed, verified, explicitly authorized migration |
 ## Administration and clients
 I will support optional device/fleet control, revocation, remote requests, policies, health/notifications, audit, headless jobs, explicit server-to-server mappings; CLI/API/MCP, optional AI assistance, native Android, tablets/foldables, Linux/Windows/macOS, limited iOS/iPadOS, Wear OS and optional Firefox/Chrome endpoint handoff. No TV client. Every control must show real availability and failure states; no pretend features.
+
+## Foundation status
+
+Offline planner and synthetic journal are now in development; complete SyncGuard, Conflict Studio, durable encrypted Recovery Vault, remote verification, semantic DAV conversion, real providers, service/UI and all other roadmap features remain planned. No verified full-feature completion.
